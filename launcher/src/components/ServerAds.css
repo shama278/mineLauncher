@@ -1,0 +1,147 @@
+.server-ads {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.server-ads-header h3 {
+  font-size: 1rem;
+  margin-bottom: 10px;
+  color: #fff;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.server-ad-card {
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.server-ad-card:hover {
+  transform: translateY(-3px);
+}
+
+.server-ad-image {
+  height: 160px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  flex: 1;
+}
+
+/* Градиенты для разных типов серверов */
+.server-ad-image-skyblock {
+  background: linear-gradient(135deg, #4a90e2 0%, #357abd 100%);
+  position: relative;
+}
+
+.server-ad-image-skyblock::before {
+  content: 'SkyBlock';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 2rem;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.3);
+  text-transform: uppercase;
+  letter-spacing: 4px;
+}
+
+.server-ad-image-survival {
+  background: linear-gradient(135deg, #50c878 0%, #3da85c 100%);
+  position: relative;
+}
+
+.server-ad-image-survival::before {
+  content: 'Survival';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 2rem;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.3);
+  text-transform: uppercase;
+  letter-spacing: 4px;
+}
+
+.server-ad-image-creative {
+  background: linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 100%);
+  position: relative;
+}
+
+.server-ad-image-creative::before {
+  content: 'Creative';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 2rem;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.3);
+  text-transform: uppercase;
+  letter-spacing: 4px;
+}
+
+.server-ad-overlay {
+  width: 100%;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.9));
+  padding: 15px;
+  color: #fff;
+}
+
+.server-ad-overlay h4 {
+  font-size: 1.1rem;
+  margin-bottom: 6px;
+  font-weight: 700;
+}
+
+.server-ad-overlay p {
+  font-size: 0.8rem;
+  margin-bottom: 8px;
+  opacity: 0.9;
+}
+
+.server-ad-stats {
+  display: flex;
+  gap: 12px;
+  font-size: 0.75rem;
+  opacity: 0.8;
+}
+
+.server-ad-indicators {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px;
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.indicator {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(255, 255, 255, 0.3);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  padding: 0;
+}
+
+.indicator.active {
+  background: #fff;
+  width: 24px;
+  border-radius: 4px;
+}
+
+.indicator:hover {
+  background: rgba(255, 255, 255, 0.6);
+}
